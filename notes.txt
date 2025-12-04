@@ -1,0 +1,15 @@
+KDB (Database system)
+
+Flow
+
+
+1. File Storage Engine
+    define a row (fixed length or no?)
+    way to store the row in a file (create page, search in page, CURD ops)
+    B-trees to store the 
+    implement B tree creation, balancing algo
+
+2. SQL parser
+    parse the sql query 
+    have error management for syntax errors
+    tokenize it into method calls
